@@ -78,7 +78,7 @@ git clone https://github.com/Davibzf/ArmsTrack-1933-2024.git
 cd ArmsTrack-1933-2024
 
 # Instale as dependências
-pip install pandas plotly nbformat
+pip install -r requirements.txt
 
 # Abra o notebook
 jupyter notebook ArmsTrack.ipynb
@@ -90,3 +90,7 @@ jupyter notebook ArmsTrack.ipynb
 
 > Este projeto utiliza dados públicos e destina-se exclusivamente a fins acadêmicos e educacionais.
 > Nenhuma informação classificada ou restrita está contida no dataset analisado.
+
+## Qualidade dos dados
+
+Execute `python profile_dataset.py` para verificar o esquema, os IDs duplicados, a cobertura histórica e a ausência de valores antes da análise. A presença de registros no catálogo não representa o inventário atual de cada país; trate as estatísticas como descritivas da amostra.
